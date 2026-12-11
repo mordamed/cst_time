@@ -13,3 +13,9 @@ fn guard_is_unreachable_from_body() {
     t.compile_fail("tests/ui/forget_guard.rs");
     t.compile_fail("tests/ui/move_guard.rs");
 }
+
+#[test]
+fn mut_argument_raises_no_warning() {
+    let t = trybuild::TestCases::new();
+    t.pass("tests/ui/mut_arg_no_warning.rs");
+}

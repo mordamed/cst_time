@@ -43,15 +43,19 @@ pub fn cst_time(_attr: TokenStream, item: TokenStream) -> TokenStream {
     }
 
     // Input barriers: rebind each plain `name: Type` argument through black_box.
+    // The `mut` of a parameter moves to the rebinding: the original binding is
+    // only read once (by black_box), so keeping `mut` on it would raise an
+    // `unused_mut` warning in user code. `mut` on a by-value parameter is not
+    // part of the function's type, so callers see no difference.
     let pins: Vec<Stmt> = function
         .sig
         .inputs
-        .iter()
+        .iter_mut()
         .filter_map(|arg| match arg {
-            FnArg::Typed(pat_type) => match &*pat_type.pat {
+            FnArg::Typed(pat_type) => match &mut *pat_type.pat {
                 Pat::Ident(pi) if pi.by_ref.is_none() && pi.subpat.is_none() => {
-                    let ident = &pi.ident;
-                    let mutability = &pi.mutability;
+                    let ident = pi.ident.clone();
+                    let mutability = pi.mutability.take();
                     Some(parse_quote! {
                         let #mutability #ident = ::core::hint::black_box(#ident);
                     })
