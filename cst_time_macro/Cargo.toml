@@ -1,0 +1,15 @@
+[package]
+name = "cst_time_macro"
+version = "0.1.0"
+edition = "2021"
+description = "Proc-macro for the cst_time crate (use cst_time instead)"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/mordamed/cst_time"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+syn = {version = "2" , features =["full"]}
+quote = "1"
+proc-macro2 = "1"

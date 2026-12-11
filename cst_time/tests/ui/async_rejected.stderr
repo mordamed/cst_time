@@ -1,0 +1,5 @@
+error: #[cst_time] does not support async fn
+ --> tests/ui/async_rejected.rs:6:1
+  |
+6 | async fn f(x: u64) -> u64 {
+  | ^^^^^

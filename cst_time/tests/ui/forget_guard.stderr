@@ -1,0 +1,12 @@
+error[E0425]: cannot find value `_guard` in this scope
+ --> tests/ui/forget_guard.rs:7:23
+  |
+7 |     core::mem::forget(_guard);
+  |                       ^^^^^^ not found in this scope
+  |
+help: an identifier with the same name is defined here, but is not accessible due to macro hygiene
+ --> tests/ui/forget_guard.rs:5:1
+  |
+5 | #[cst_time]
+  | ^^^^^^^^^^^
+  = note: this error originates in the attribute macro `cst_time` (in Nightly builds, run with -Z macro-backtrace for more info)
