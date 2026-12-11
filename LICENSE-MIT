@@ -1,3 +1,0 @@
-cd ~/cst_time
-curl -sL https://www.apache.org/licenses/LICENSE-2.0.txt -o cst_time/LICENSE-APACHE
-curl -sL https://raw.githubusercontent.com/github/choosealicense.com/gh-pages/_licenses/mit.txt | sed '1,/^---$/d' | sed '1,/^---$/d' > cst_time/LICENSE-MIT
