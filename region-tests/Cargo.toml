@@ -1,0 +1,57 @@
+[package]
+name = "pathological_examples"
+version = "0.1.0"
+edition = "2021"
+publish = false
+autoexamples = false
+
+[dependencies]
+cst_time = { path = "../cst_time" }
+
+[[example]]
+name = "demo"
+path = "demo.rs"
+
+[[example]]
+name = "c1_div_secret"
+path = "c1_div_secret.rs"
+
+[[example]]
+name = "c2_div_by_constant"
+path = "c2_div_by_constant.rs"
+
+[[example]]
+name = "c3_mod_secret"
+path = "c3_mod_secret.rs"
+
+[[example]]
+name = "c4_u128_div"
+path = "c4_u128_div.rs"
+
+[[example]]
+name = "c5_generic_div"
+path = "c5_generic_div.rs"
+
+[[example]]
+name = "c6_subnormal_float"
+path = "c6_subnormal_float.rs"
+
+[[example]]
+name = "c7_not_in_dit_list"
+path = "c7_not_in_dit_list.rs"
+
+[[example]]
+name = "c8_leak_outside_region"
+path = "c8_leak_outside_region.rs"
+
+[[example]]
+name = "c9_naive_fence"
+path = "c9_naive_fence.rs"
+
+[[example]]
+name = "c10_unpinned_inputs"
+path = "c10_unpinned_inputs.rs"
+
+[[example]]
+name = "t1_transitive"
+path = "t1_transitive.rs"

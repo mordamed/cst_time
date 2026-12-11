@@ -1,6 +1,6 @@
 [package]
 name = "cst_time_macro"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Proc-macro for the cst_time crate (use cst_time instead)"
 license = "MIT OR Apache-2.0"

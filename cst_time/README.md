@@ -3,7 +3,7 @@
 `#[cst_time]` runs a function with **ARM FEAT_DIT** (Data Independent Timing)
 enabled, and restores the caller's DIT state on every exit path.
 
-> **⚠️ 0.1.0 crashes on cores without FEAT_DIT.**
+> **⚠️ 0.1.x crashes on cores without FEAT_DIT.**
 > `msr DIT` is executed unconditionally: on a core that does not implement
 > FEAT_DIT (anything before ARMv8.4-A, e.g. Cortex-A76 / Raspberry Pi 5,
 > Neoverse-N1 / AWS Graviton2) the process is killed with `SIGILL`.

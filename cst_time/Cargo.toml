@@ -1,6 +1,6 @@
 [package]
 name = "cst_time"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "#[cst_time]: run a function with ARM FEAT_DIT (data-independent timing) enabled"
 license = "MIT OR Apache-2.0"
@@ -13,6 +13,6 @@ repository = "https://github.com/mordamed/cst_time"
 targets = ["aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 
 [dependencies]
-cst_time_macro = { path = "../cst_time_macro", version = "0.1.0" }
+cst_time_macro = { path = "../cst_time_macro", version = "0.1.1" }
 [dev-dependencies]
 trybuild = "1"

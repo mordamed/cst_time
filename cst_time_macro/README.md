@@ -12,7 +12,7 @@ cst_time = "0.1"
 
 See the [`cst_time` README](https://crates.io/crates/cst_time) for usage,
 guarantees and limitations (including the `SIGILL` warning for cores without
-FEAT_DIT in 0.1.0).
+FEAT_DIT in 0.1.x).
 
 ## License
 

@@ -31,6 +31,6 @@ for cpu in neoverse-v1 neoverse-n1 cortex-a76; do
 done
 
 echo "== 4. Binary: are the watched instructions inside the region? (all opt-levels)"
-../../PathologicalExamples/test_region.sh || status=1
+./region-tests/test_region.sh || status=1
 
 exit $status
